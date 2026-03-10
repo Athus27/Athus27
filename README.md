@@ -1,13 +1,14 @@
 <!-- PROFILE HEADER -->
+
 <h1 align="center">Olá, eu sou o Athus 👋</h1>
+
 <p align="center">
-  Desenvolvedor Android • Kotlin • Jetpack Compose<br/>
-  João Monlevade/MG • Estudante de Eng. da Computação (UFOP) — <b>7º período</b><br/>
+  Engenheiro de Computação em formação • Desenvolvimento Web • Data<br/>
+  João Monlevade/MG • UFOP — <b>7º período</b><br/>
   <a href="mailto:athussilva27@gmail.com">athussilva27@gmail.com</a>
 </p>
 
 <p align="center">
-  <!-- Redes -->
   <a href="https://www.linkedin.com/in/athussilva/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
@@ -15,86 +16,120 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://www.behance.net/athussilvasouza">
-    <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Design%20Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-## 👨‍💻 Sobre mim
-- Foco atual: **Android nativo** com **Kotlin + Jetpack Compose**.  
-- Interesses: **MVVM**, **Navigation**, **Room**, **Retrofit**, **Firebase (Auth/Firestore/Storage)**.  
-- Objetivo 2025: **estágio Android** e publicação de apps na Play Store.  
-- Portfólio em construção no repo: **[-android-kotlin-masterclass](https://github.com/Athus27/-android-kotlin-masterclass)**.  
+# 👨‍💻 Sobre mim
+
+Sou estudante de **Engenharia de Computação na UFOP**, com interesse em **desenvolvimento de software, sistemas web e análise de dados**.
+
+Atualmente estou focado em:
+
+- **Full-stack development**
+- **Meteor + React**
+- **MongoDB**
+- **análise de dados e engenharia de software**
+
+Experiências:
+
+- Diretor de Marketing — **Empresa Júnior Visão Tecnologia e Sistemas**
+- Projetos acadêmicos envolvendo **análise de dados**
+- Desenvolvimento de aplicações web e mobile
 
 ---
 
-## 🛠️ Tech Stack & Ferramentas
+# 🚀 Projetos em destaque
+
+### 📚 StudyFlow (em desenvolvimento)
+
+Sistema para organização de estudos e produtividade acadêmica.
+
+Stack:
+
+```
+
+Meteor
+React
+MongoDB
+Material UI
+
+```
+
+Funcionalidades:
+
+- autenticação de usuário
+- gerenciamento de tarefas de estudo
+- organização por disciplinas
+- dashboard de produtividade
+
+---
+
+### 🧪 Meteor Practice
+
+Repositório de estudos do framework **Meteor**, baseado na documentação oficial.
+
+Conteúdos:
+
+- React + Meteor
+- publications e methods
+- arquitetura cliente / servidor
+
+---
+
+### 📊 Data Analysis Projects
+
+Projetos de **análise de dados e pesquisa** desenvolvidos durante a graduação.
+
+Ferramentas utilizadas:
+
+```
+
+Python
+Pandas
+Jupyter
+
+```
+
+---
+
+# 🛠️ Tecnologias
 
 <p align="center">
-  <!-- Linguagens -->
-  <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
 
-  <!-- Android -->
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 
-  <!-- Banco de dados & API -->
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Retrofit-4285F4?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 
-  <!-- Ferramentas -->
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" />
+<img src="https://img.shields.io/badge/Meteor-E04E39?style=for-the-badge&logo=meteor&logoColor=white"/>
 
-  <!-- Design -->
-  <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
-  <img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+
 </p>
 
 ---
 
-## 📊 Estatísticas
+# 📊 GitHub Stats
 
-<picture>
-  <source srcset="https://github-readme-stats.vercel.app/api?username=Athus27&show_icons=true&hide_title=true&rank_icon=github&theme=github_dark" media="(prefers-color-scheme: dark)" />
-  <source srcset="https://github-readme-stats.vercel.app/api?username=Athus27&show_icons=true&hide_title=true&rank_icon=github" media="(prefers-color-scheme: light)" />
-  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Athus27&show_icons=true&hide_title=true&rank_icon=github"/>
-</picture>
-
-<picture>
-  <source srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Athus27&layout=compact&langs_count=8&theme=github_dark&hide=html,css" media="(prefers-color-scheme: dark)" />
-  <source srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Athus27&layout=compact&langs_count=8&hide=html,css" media="(prefers-color-scheme: light)" />
-  <img alt="Top Langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Athus27&layout=compact&langs_count=8&hide=html,css"/>
-</picture>
-
-<picture>
-  <source srcset="https://streak-stats.demolab.com?user=Athus27&theme=github-dark-blue&hide_border=true" media="(prefers-color-scheme: dark)" />
-  <source srcset="https://streak-stats.demolab.com?user=Athus27&hide_border=true" media="(prefers-color-scheme: light)" />
-  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=Athus27&hide_border=true"/>
-</picture>
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Athus27&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Athus27&layout=compact&langs_count=8&theme=github_dark"/>
+</p>
 
 ---
 
-## 📌 Repositórios em destaque
+# 📬 Contato
 
-<a href="https://github.com/Athus27/-android-kotlin-masterclass">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Athus27&repo=-android-kotlin-masterclass&description_lines_count=2" />
-</a>
-
----
-
-## 📬 Contato
-- **E-mail:** <a href="mailto:athussilva27@gmail.com">athussilva27@gmail.com</a>  
-- **LinkedIn:** [athussilva](https://www.linkedin.com/in/athussilva/)  
-- **Behance:** [athussilvasouza](https://www.behance.net/athussilvasouza)  
-- **GitHub:** [@Athus27](https://github.com/Athus27)
+📧 **Email:** athussilva27@gmail.com  
+💼 **LinkedIn:** https://www.linkedin.com/in/athussilva/  
+🎨 **Design Portfolio:** https://www.behance.net/athussilvasouza  
 
 ---
