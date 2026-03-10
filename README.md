@@ -3,8 +3,8 @@
 <h1 align="center">Olá, eu sou o Athus 👋</h1>
 
 <p align="center">
-  Engenheiro de Computação em formação • Desenvolvimento Web • Data<br/>
-  João Monlevade/MG • UFOP — <b>7º período</b><br/>
+  Engenheiro de Computação em formação • Desenvolvimento Web • Dados<br/>
+  João Monlevade/MG • UFOP — <b>8º período</b><br/>
   <a href="mailto:athussilva27@gmail.com">athussilva27@gmail.com</a>
 </p>
 
@@ -28,39 +28,37 @@ Sou estudante de **Engenharia de Computação na UFOP**, com interesse em **dese
 
 Atualmente estou focado em:
 
-- **Full-stack development**
+- **Desenvolvimento Web**
 - **Meteor + React**
 - **MongoDB**
-- **análise de dados e engenharia de software**
+- **Análise de dados**
 
-Experiências:
+---
+
+# 💼 Experiência
 
 - Diretor de Marketing — **Empresa Júnior Visão Tecnologia e Sistemas**
-- Projetos acadêmicos envolvendo **análise de dados**
-- Desenvolvimento de aplicações web e mobile
+- Projetos acadêmicos
+- Desenvolvimento de aplicações simples para **web e mobile**
 
 ---
 
 # 🚀 Projetos em destaque
 
-### 📚 StudyFlow (em desenvolvimento)
+### 📚 StudyFlow *(em desenvolvimento)*
 
 Sistema para organização de estudos e produtividade acadêmica.
 
 Stack:
 
-```
+- Meteor
+- React
+- MongoDB
+- Material UI
 
-Meteor
-React
-MongoDB
-Material UI
+Funcionalidades planejadas:
 
-```
-
-Funcionalidades:
-
-- autenticação de usuário
+- autenticação de usuários
 - gerenciamento de tarefas de estudo
 - organização por disciplinas
 - dashboard de produtividade
@@ -71,27 +69,11 @@ Funcionalidades:
 
 Repositório de estudos do framework **Meteor**, baseado na documentação oficial.
 
-Conteúdos:
+Conteúdos explorados:
 
 - React + Meteor
-- publications e methods
 - arquitetura cliente / servidor
-
----
-
-### 📊 Data Analysis Projects
-
-Projetos de **análise de dados e pesquisa** desenvolvidos durante a graduação.
-
-Ferramentas utilizadas:
-
-```
-
-Python
-Pandas
-Jupyter
-
-```
+- collections e methods
 
 ---
 
@@ -117,12 +99,13 @@ Jupyter
 
 ---
 
-# 📊 GitHub Stats
+# 🎯 Interesses técnicos
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Athus27&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Athus27&layout=compact&langs_count=8&theme=github_dark"/>
-</p>
+- desenvolvimento de software
+- sistemas web
+- análise de dados
+- arquitetura de software
+- engenharia de software
 
 ---
 
