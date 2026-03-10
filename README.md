@@ -109,6 +109,20 @@ Conteúdos explorados:
 
 ---
 
+## 📊 Estatísticas
+
+<p align="center">
+
+<picture>
+  <source srcset="https://streak-stats.demolab.com?user=Athus27&theme=github-dark-blue&hide_border=true" media="(prefers-color-scheme: dark)" />
+  <source srcset="https://streak-stats.demolab.com?user=Athus27&hide_border=true" media="(prefers-color-scheme: light)" />
+  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=Athus27&hide_border=true"/>
+</picture>
+
+</p>
+
+---
+
 # 📬 Contato
 
 📧 **Email:** athussilva27@gmail.com  
