@@ -29,9 +29,9 @@ Sou estudante de **Engenharia de Computação na UFOP**, com interesse em **dese
 Atualmente estou focado em:
 
 - **Desenvolvimento Web**
-- **Meteor + React**
-- **MongoDB**
-- **Análise de dados**
+- **Spock, Junit**
+- **PostgreSQL**
+- **Groovy,Java**
 
 ---
 
