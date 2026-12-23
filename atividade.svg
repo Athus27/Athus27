@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 113" width="495" role="img">
-<title>Contribuições públicas até 22/12/2026</title>
+<title>Contribuições públicas até 23/12/2026</title>
 <rect width="330" height="113" rx="9" fill="#101d2b"/>
 <rect x="10" y="21" width="10" height="10" rx="2" fill="#263849"/>
 <rect x="10" y="33" width="10" height="10" rx="2" fill="#0e6145"/>
@@ -184,5 +184,6 @@
 <rect x="298" y="93" width="10" height="10" rx="2" fill="#0e6145"/>
 <rect x="310" y="21" width="10" height="10" rx="2" fill="#263849"/>
 <rect x="310" y="33" width="10" height="10" rx="2" fill="#119867"/>
-<rect x="310" y="45" width="10" height="10" rx="2" fill="#263849"/>
+<rect x="310" y="45" width="10" height="10" rx="2" fill="#0e6145"/>
+<rect x="310" y="57" width="10" height="10" rx="2" fill="#263849"/>
 </svg>
